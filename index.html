@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Notification Tracker</title>
+  <link rel="stylesheet" href="design-system/tokens.css">
+  <link rel="stylesheet" href="design-system/base.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <div class="kn-app">
+    <!-- Navigation -->
+    <nav class="kn-nav">
+      <div class="kn-nav__container">
+        <a href="#" class="kn-nav__logo">Job Notification Tracker</a>
+        <button class="kn-nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="kn-nav__links" id="nav-links">
+          <li>
+            <a href="#/dashboard" class="kn-nav__link" data-route="/dashboard">Dashboard</a>
+          </li>
+          <li>
+            <a href="#/saved" class="kn-nav__link" data-route="/saved">Saved</a>
+          </li>
+          <li>
+            <a href="#/digest" class="kn-nav__link" data-route="/digest">Digest</a>
+          </li>
+          <li>
+            <a href="#/settings" class="kn-nav__link" data-route="/settings">Settings</a>
+          </li>
+          <li>
+            <a href="#/proof" class="kn-nav__link" data-route="/proof">Proof</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Page Content -->
+    <main class="kn-page" id="page-content">
+      <!-- Content will be rendered by app.js -->
+    </main>
+  </div>
+
+  <!-- Modal (portal) -->
+  <div class="kn-modal" id="job-modal" aria-hidden="true">
+    <div class="kn-modal__backdrop" id="modal-backdrop"></div>
+    <div class="kn-modal__content" id="modal-content">
+      <div class="kn-modal__inner">
+        <h2 class="kn-modal__title" id="modal-title"></h2>
+        <p class="kn-modal__company" id="modal-company"></p>
+        <div class="kn-modal__skills" id="modal-skills"></div>
+        <p class="kn-modal__description" id="modal-description"></p>
+        <button type="button" class="kn-btn kn-btn--primary kn-modal__close" id="modal-close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="kn-toast" id="toast" aria-live="polite" aria-atomic="true">
+    <div class="kn-toast__content" id="toast-content"></div>
+  </div>
+
+  <script src="data/jobs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

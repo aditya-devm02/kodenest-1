@@ -1,0 +1,44 @@
+/**
+ * KodNest Premium Build System — Design Tokens
+ * One mind. No visual drift.
+ * Import this file once at app root.
+ */
+
+:root {
+  /* ——— Color (max 4 + semantic) ——— */
+  --kn-background: #F7F6F3;
+  --kn-text: #111111;
+  --kn-accent: #8B0000;
+  --kn-success: #4A6741;
+  --kn-warning: #8B6914;
+  --kn-border: #E8E6E2;
+
+  /* ——— Typography ——— */
+  --kn-font-serif: Georgia, "Times New Roman", Times, serif;
+  --kn-font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --kn-heading-size-lg: 2rem;
+  --kn-heading-size-md: 1.5rem;
+  --kn-heading-size-sm: 1.25rem;
+  --kn-body-size: 1rem;       /* 16px; use 1.125rem for 18px where needed */
+  --kn-body-size-lg: 1.125rem;
+
+  --kn-line-height-tight: 1.4;
+  --kn-line-height-body: 1.65;
+  --kn-line-height-loose: 1.8;
+  --kn-text-max-width: 720px;
+
+  /* ——— Spacing (only this scale) ——— */
+  --kn-space-1: 8px;
+  --kn-space-2: 16px;
+  --kn-space-3: 24px;
+  --kn-space-4: 40px;
+  --kn-space-5: 64px;
+
+  /* ——— Layout ——— */
+  --kn-workspace-width: 70%;
+  --kn-panel-width: 30%;
+  --kn-topbar-height: 56px;
+  --kn-radius: 4px;
+  --kn-transition: 175ms ease-in-out;
+}
